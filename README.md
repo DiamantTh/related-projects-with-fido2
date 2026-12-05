@@ -13,6 +13,7 @@ Die Trennung zwischen `MFA/2FA` und `Passwordless` ist absichtlich strikt:
 ## Kategorien
 
 - [Cloud und Zusammenarbeit](categories/cloud-collaboration.md)
+- [Kalender, Kontakte und DAV](categories/calendar-contacts-dav.md)
 - [CMS](categories/cms.md)
 - [Code-Hosting und DevOps](categories/code-hosting-devops.md)
 - [Community und Foren](categories/community-forums.md)
@@ -30,6 +31,14 @@ Details: [categories/cloud-collaboration.md](categories/cloud-collaboration.md)
 | Projekt | Sprache | Impl. | MFA/2FA | Passwordless | Ausblick | Links |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nextcloud | PHP | Off. App | Ja | Ja | Vorhanden | [Site](https://nextcloud.com/) · [Code](https://github.com/nextcloud/server) · [2FA-App](https://apps.nextcloud.com/apps/twofactor_webauthn) · [PW-Issue](https://github.com/nextcloud/server/issues/51137) · [MFA-Hinweis](https://github.com/nextcloud/twofactor_webauthn/issues/475) |
+
+## Kalender, Kontakte und DAV
+
+Details: [categories/calendar-contacts-dav.md](categories/calendar-contacts-dav.md)
+
+| Projekt | Sprache | Impl. | MFA/2FA | Passwordless | Ausblick | Links |
+| --- | --- | --- | --- | --- | --- | --- |
+| Baïkal | PHP | Kein Nachweis | Kein Nachweis | Kein Nachweis | Offen | [Site](https://sabre.io/baikal/) · [Code](https://github.com/sabre-io/Baikal) · [MFA #1462 (Duplikat)](https://github.com/sabre-io/Baikal/issues/1462) · [MFA #1042 (offen)](https://github.com/sabre-io/Baikal/issues/1042) |
 
 ## CMS
 
