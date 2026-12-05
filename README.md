@@ -170,8 +170,7 @@ Details: [categories/wikis-knowledge.md](categories/wikis-knowledge.md)
 
 ## Offene und negative Faelle
 
-- `MyBB` dokumentiert offiziell `Two-Factor Authentication` mit `Authenticator Apps` und QR-Code-Setup fuer Administratoren im Admin-CP. Die allgemeine Security-Doku erwaehnt zwar `U2F` als bevorzugten Faktor-Typ, aber einen belastbaren offiziellen WebAuthn-Nachweis fuer MyBB selbst habe ich weiterhin nicht gefunden: https://docs.mybb.com/1.8/administration/security/2fa/ und https://docs.mybb.com/1.8/administration/security/protection/
-- `phpBB` zeigt in den offiziellen Repositories und Erweiterungsquellen fuer mich weiter keinen belastbaren WebAuthn-Nachweis. In der deutschsprachigen Diskussion taucht nur eine Erweiterung mit `U2F` und `OTP` auf: https://www.phpbb.de/community/viewtopic.php?t=246177 und https://github.com/phpbb-extensions
+Die offenen und negativen Fälle sind pro Software im [Kritikblock](kritik/README.md) dokumentiert. Dort stehen der belegte Stand und die jeweilige kritische Einordnung getrennt; persönliche Ergänzungen bleiben ausdrücklich offen.
 
 ## Lizenz
 
