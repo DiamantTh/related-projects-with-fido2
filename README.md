@@ -24,6 +24,10 @@ Die Trennung zwischen `MFA/2FA` und `Passwordless` ist absichtlich strikt:
 - [Ticketsysteme und Helpdesk](categories/ticketing-helpdesk.md)
 - [Wikis und Wissensmanagement](categories/wikis-knowledge.md)
 
+## Projektbezogene Kritik
+
+Kritische Einordnungen liegen getrennt und pro Software unter [kritik/](kritik/README.md). Sie unterscheiden belegten Sachstand von persönlicher Wertung und lassen Platz für Ergänzungen.
+
 ## Cloud und Zusammenarbeit
 
 Details: [categories/cloud-collaboration.md](categories/cloud-collaboration.md)
@@ -38,7 +42,7 @@ Details: [categories/calendar-contacts-dav.md](categories/calendar-contacts-dav.
 
 | Projekt | Sprache | Impl. | MFA/2FA | Passwordless | Ausblick | Links |
 | --- | --- | --- | --- | --- | --- | --- |
-| Baïkal | PHP | Kein Nachweis | Kein Nachweis | Kein Nachweis | Offen | [Site](https://sabre.io/baikal/) · [Code](https://github.com/sabre-io/Baikal) · [MFA #1462 (Duplikat)](https://github.com/sabre-io/Baikal/issues/1462) · [MFA #1042 (offen)](https://github.com/sabre-io/Baikal/issues/1042) |
+| Baïkal | PHP | Kein Nachweis | Kein Nachweis | Kein Nachweis | Offen | [Site](https://sabre.io/baikal/) · [Code](https://github.com/sabre-io/Baikal) · [MFA #1462 (Duplikat)](https://github.com/sabre-io/Baikal/issues/1462) · [MFA #1042 (offen)](https://github.com/sabre-io/Baikal/issues/1042) · [Kritik](kritik/baikal.md) |
 
 ## CMS
 
